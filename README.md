@@ -13,4 +13,4 @@ Kompilieren & Ausführen
 bash
 g++ -O3 nvidia_berlin_career_sim.cpp -o career_sim
 ./career_sim
-Verwende Code mit Vorsicht.
+
